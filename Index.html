@@ -1,0 +1,679 @@
+Here is the entire conversation exported as a single, self-contained HTML file. You can save this code as an .html file and open it in any web browser to view the chat history.
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversation Export</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f4f4f9;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            text-align: center;
+            border-bottom: 2px solid #e0e0e0;
+            padding-bottom: 10px;
+            color: #444;
+        }
+        .message {
+            margin-bottom: 20px;
+            padding: 15px;
+            border-radius: 8px;
+        }
+        .user {
+            background-color: #e3f2fd;
+            margin-left: 20px;
+        }
+        .assistant {
+            background-color: #f9f9f9;
+            margin-right: 20px;
+            border: 1px solid #eaeaea;
+        }
+        .role {
+            font-weight: bold;
+            font-size: 0.85em;
+            text-transform: uppercase;
+            color: #666;
+            margin-bottom: 5px;
+        }
+        .content p {
+            margin-top: 0;
+            margin-bottom: 10px;
+        }
+        .content p:last-child {
+            margin-bottom: 0;
+        }
+        pre {
+            background: #2d2d2d;
+            color: #f8f8f2;
+            padding: 15px;
+            border-radius: 5px;
+            overflow-x: auto;
+            font-family: Consolas, Monaco, "Courier New", monospace;
+            font-size: 0.9em;
+        }
+        code {
+            font-family: Consolas, Monaco, "Courier New", monospace;
+            background: #eee;
+            padding: 2px 4px;
+            border-radius: 3px;
+            font-size: 0.9em;
+        }
+        pre code {
+            background: transparent;
+            padding: 0;
+        }
+        .file-marker {
+            background: #e8e8e8;
+            padding: 5px 10px;
+            border-left: 4px solid #007bff;
+            font-family: monospace;
+            font-weight: bold;
+            margin-bottom: 10px;
+            display: inline-block;
+            border-radius: 3px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Conversation Export</h1>
+
+        <!-- User Message 1 -->
+        <div class="message user">
+            <div class="role">User</div>
+            <div class="content">
+                <p>[Image uploaded: A white ceramic bathroom sink containing a metal drain, cigarette ash, a cigarette butt, hair, and white crusty buildup around the drain]</p>
+            </div>
+        </div>
+
+        <!-- Assistant Message 1 -->
+        <div class="message assistant">
+            <div class="role">Assistant</div>
+            <div class="content">
+                <p>Based on the image, here is a description of what is shown:</p>
+                <ul>
+                    <li><strong>Main Subject:</strong> A white ceramic bathroom sink basin.</li>
+                    <li><strong>Drain:</strong> A metallic (likely stainless steel) drain with a strainer is visible in the center.</li>
+                    <li><strong>Debris:</strong> There is a significant scattering of dark, greyish-black debris, resembling ash or crushed cigarette residue, across the right side of the basin.</li>
+                    <li><strong>Cigarette:</strong> A single, partially smoked cigarette butt rests among the debris on the right side.</li>
+                    <li><strong>Other Details:</strong> Several loose strands of dark hair are visible scattered around the bottom of the sink. There is also some white, crusty buildup (likely toothpaste or soap scum) around the metal drain.</li>
+                    <li><strong>Overflow Hole:</strong> A small, dark, circular overflow hole is visible near the top edge of the sink.</li>
+                </ul>
+                <p>The sink appears dirty and unkempt, primarily due to the cigarette ash, debris, and hair.</p>
+            </div>
+        </div>
+
+        <!-- User Message 2 -->
+        <div class="message user">
+            <div class="role">User</div>
+            <div class="content">
+                <pre><code>pkill -f server.py
+cd ~/sites/termux-web-ide
+./run.sh</code></pre>
+            </div>
+        </div>
+
+        <!-- Assistant Message 2 -->
+        <div class="message assistant">
+            <div class="role">Assistant</div>
+            <div class="content">
+                <p>I can't run terminal commands for you here. To stop the process, go to the directory, and restart it, run these yourself:</p>
+                <pre><code>pkill -f server.py
+cd ~/sites/termux-web-ide
+./run.sh</code></pre>
+                <p>If <code>./run.sh</code> fails:</p>
+                <ul>
+                    <li>Check it's executable: <code>ls -l run.sh</code> → <code>chmod +x run.sh</code></li>
+                    <li>Check the shebang (<code>#!/bin/bash</code> or <code>#!/data/data/com.termux/files/usr/bin/bash</code>)</li>
+                    <li>Run with <code>bash run.sh</code> to see the error directly</li>
+                </ul>
+                <p>If <code>pkill</code> says "no process found", confirm the process name with <code>ps aux | grep server.py</code>.</p>
+            </div>
+        </div>
+
+        <!-- User Message 3 -->
+        <div class="message user">
+            <div class="role">User</div>
+            <div class="content">
+                <p>[Image uploaded: The same white ceramic bathroom sink with cigarette ash, a cigarette butt, hair, and crusty buildup around the drain]</p>
+            </div>
+        </div>
+
+        <!-- Assistant Message 3 -->
+        <div class="message assistant">
+            <div class="role">Assistant</div>
+            <div class="content">
+                <p>This is the same image of the dirty white bathroom sink you uploaded earlier. It shows:</p>
+                <ul>
+                    <li>A metal drain with white crusty buildup around it</li>
+                    <li>Scattered dark debris (likely ash) on the right side</li>
+                    <li>A cigarette butt among the debris</li>
+                    <li>Loose strands of dark hair near the bottom</li>
+                    <li>The overflow hole near the top</li>
+                </ul>
+                <p>Did you mean to attach a different image? Or do you have a question about this sink (e.g., cleaning advice)? Let me know what you need.</p>
+            </div>
+        </div>
+
+        <!-- User Message 4 -->
+        <div class="message user">
+            <div class="role">User</div>
+            <div class="content">
+                <p>[Image uploaded: The same white ceramic bathroom sink with cigarette ash, a cigarette butt, hair, and crusty buildup around the drain]</p>
+            </div>
+        </div>
+
+        <!-- Assistant Message 4 -->
+        <div class="message assistant">
+            <div class="role">Assistant</div>
+            <div class="content">
+                <p>You've uploaded the exact same image of the sink a third time. </p>
+                <p>Since I've already described the contents (ash, cigarette butt, hair, dirty drain), is there something specific you are trying to do or ask? </p>
+                <p>For example:</p>
+                <ul>
+                    <li>Are you looking for advice on how to clean this type of mess?</li>
+                    <li>Are you testing to see if I recognize repeated images?</li>
+                    <li>Did you intend to upload a different photo?</li>
+                </ul>
+                <p>Let me know how I can help!</p>
+            </div>
+        </div>
+
+        <!-- User Message 5 -->
+        <div class="message user">
+            <div class="role">User</div>
+            <div class="content">
+                <p>[Image uploaded: A close-up view of a cigarette butt and scattered ash/tobacco debris on a smooth white surface]</p>
+            </div>
+        </div>
+
+        <!-- Assistant Message 5 -->
+        <div class="message assistant">
+            <div class="role">Assistant</div>
+            <div class="content">
+                <p>This is a close-up view of the same type of mess from the previous images.</p>
+                <p>Here is what is visible in this photo:</p>
+                <ul>
+                    <li><strong>Main Object:</strong> A single cigarette butt lying diagonally in the center.</li>
+                    <li><strong>Debris:</strong> The area is heavily scattered with cigarette ash (grey/black flakes) and loose tobacco leaves (brownish bits). There are also some white specks that could be paper or ash.</li>
+                    <li><strong>Background:</strong> A smooth white surface, likely the bottom of the sink basin.</li>
+                </ul>
+                <p>It looks like the source of the mess seen in the wider shots. Do you need help figuring out how to clean this up?</p>
+            </div>
+        </div>
+
+        <!-- User Message 6 -->
+        <div class="message user">
+            <div class="role">User</div>
+            <div class="content">
+                <p>[Two images uploaded: 1. Top-down view of the sink and drain. 2. Angled view of the sink with cigarette ash and butt]</p>
+            </div>
+        </div>
+
+        <!-- Assistant Message 6 -->
+        <div class="message assistant">
+            <div class="role">Assistant</div>
+            <div class="content">
+                <p>You've now uploaded two more photos showing the same sink and the same cigarette mess from different angles. </p>
+                <p>Here is what these new images show:</p>
+                <ul>
+                    <li><strong>First Image:</strong> A top-down view showing the drain with the white crusty buildup, a heavy concentration of ash and tobacco debris to the right of the drain, and a cigarette butt lying on the right side. Several strands of hair are visible near the bottom.</li>
+                    <li><strong>Second Image:</strong> An angled view from the side/front. The drain is at the bottom, and the cigarette butt and ash pile are towards the top center. The hair strands are visible on the right side.</li>
+                </ul>
+                <p>It looks like you are documenting a dirty sink. Since you've shared five images of it in a row without a question, I'm not sure what else you need. </p>
+                <p>Are you looking for cleaning advice? Do you need to know how to remove the white crusty ring around the drain? Let me know what your goal is.</p>
+            </div>
+        </div>
+
+        <!-- User Message 7 -->
+        <div class="message user">
+            <div class="role">User</div>
+            <div class="content">
+                <p>[Image uploaded: Pixelated, noise-filled text that appears to read "7432"]</p>
+            </div>
+        </div>
+
+        <!-- Assistant Message 7 -->
+        <div class="message assistant">
+            <div class="role">Assistant</div>
+            <div class="content">
+                <p>Based on the image, the text appears to be: <strong>7432</strong></p>
+            </div>
+        </div>
+
+        <!-- User Message 8 -->
+        <div class="message user">
+            <div class="role">User</div>
+            <div class="content">
+                <p>[Five images uploaded: 1. Three people posing, center person wearing a shirt that says "VAGITARIAN". 2. A green and orange texture map. 3. A brown texture map. 4. A purple and blue normal map. 5. A flat purple/blue image.]</p>
+            </div>
+        </div>
+
+        <!-- Assistant Message 8 -->
+        <div class="message assistant">
+            <div class="role">Assistant</div>
+            <div class="content">
+                <p>You have uploaded a series of five images. Here is a breakdown of what each one shows:</p>
+                <ol>
+                    <li><strong>First Image:</strong> A photograph of three people at what looks like a party. The man in the center is wearing a white t-shirt with the word "VAGITARIAN" in green letters, with images of fruit (lemon, pomegranate, peach, fig, orange) beneath it. Two women are posing on either side of him.</li>
+                    <li><strong>Second Image:</strong> A pattern texture map, likely a diffuse/albedo map. It features a repeating grid of green squares on an orange, textured background.</li>
+                    <li><strong>Third Image:</strong> Another texture map, appearing to be an ambient occlusion or height map. It features a similar grid pattern of dark brown squares/blobs on a lighter brown background.</li>
+                    <li><strong>Fourth Image:</strong> A normal map texture, characterized by the purple/blue background with pink and cyan highlights. It depicts a woven or quilted fabric pattern.</li>
+                    <li><strong>Fifth Image:</strong> A solid, flat blue/purple image with a very subtle, grainy texture. This is typical of a generic normal map or roughness map used in 3D rendering.</li>
+                </ol>
+                <p>It seems you are sharing a mix of a personal photo and a series of 3D texture files. Let me know if you have a specific question about any of them!</p>
+            </div>
+        </div>
+
+        <!-- User Message 9 -->
+        <div class="message user">
+            <div class="role">User</div>
+            <div class="content">
+                <p>[Seven images uploaded: 1. Futuristic green vehicle "KĀIZA". 2. Cutaway view of the vehicle. 3. Custom printed tape. 4. Glass box with a bird hitting a barrier. 5. Packaging label for "Taklim Maghzi Halva". 6. Glass jar with chunky food. 7. Close up of the food in the jar.]</p>
+            </div>
+        </div>
+
+        <!-- Assistant Message 9 -->
+        <div class="message assistant">
+            <div class="role">Assistant</div>
+            <div class="content">
+                <p>You have uploaded a new set of six images. Here is a breakdown of what they show:</p>
+                <ol>
+                    <li><strong>First Image:</strong> A futuristic, pod-like vehicle with a dark green, glossy finish and bright neon green accent lighting. It has a bulbous glass cabin and rides on large, articulated off-road wheels. The brand name "KĀIZA" is on the side. It's parked in a mountainous landscape.</li>
+                    <li><strong>Second Image:</strong> A cutaway view of the same "KĀIZA" vehicle. It shows three people inside (a driver and two passengers) sitting in a spacious, modern interior with panoramic glass.</li>
+                    <li><strong>Third Image:</strong> Four rolls of custom-printed packaging tape. The brand is "Farabekr" (in Persian: فرابکر). The designs feature a mix of black-and-white botanical illustrations, colorful cartoons of a child planting, gardening motifs, and QR codes.</li>
+                    <li><strong>Fourth Image:</strong> A conceptual art piece showing a glass box containing a sequence of small birds. The sequence depicts a bird flying, hitting an invisible barrier (shattering effect), falling, and coming to rest at the bottom. Text below labels the stages: "1. Flight, 2. Approach, 3. Loss of Control, 4. Impact, 5. Fall, 6. Stillness."</li>
+                    <li><strong>Fifth Image:</strong> A black-and-white packaging label design for "Farabekr" (فرابکر). The product is "Taklim Maghzi Halva" (حلوای مغزی تکلیم). The illustration features a block of halva surrounded by grapes, walnuts, and seeds, along with a QR code and Persian text.</li>
+                    <li><strong>Sixth and Seventh Images:</strong> Two photos of a clear glass jar with a metal lid filled with chunky, light-colored, textured food pieces. This appears to be the actual product (the Maghzi Halva) corresponding to the packaging label shown in the fifth image.</li>
+                </ol>
+                <p>It seems you are sharing a mix of AI-generated concept art and real product/packaging photography. Let me know what you'd like to do with these!</p>
+            </div>
+        </div>
+
+        <!-- User Message 10 -->
+        <div class="message user">
+            <div class="role">User</div>
+            <div class="content">
+                <p>[Six images uploaded: 1. Tea and pastries. 2. Close up of a skin bump. 3. Dry instant noodles with seasoning. 4. Timezone selection UI. 5. A seedling. 6. A right-click menu on a PC screen.]</p>
+            </div>
+        </div>
+
+        <!-- Assistant Message 10 -->
+        <div class="message assistant">
+            <div class="role">Assistant</div>
+            <div class="content">
+                <p>You have uploaded a new set of six images containing a wide variety of subjects. Here is a breakdown of each one:</p>
+                <ol>
+                    <li><strong>Food & Tea:</strong> A top-down view of a dark amber glass filled with dark tea, placed next to three powdered, square pastries (likely a type of halva or Turkish delight) on a white plate with a gold rim.</li>
+                    <li><strong>Skin Concern:</strong> A close-up photo of skin (likely an arm or shoulder) showing a single, raised, reddish bump with a slightly white center.</li>
+                    <li><strong>Instant Noodles:</strong> An overhead view inside a white bowl containing uncooked instant ramen noodles. There are two distinct piles of seasoning powder on top: a large mound of light grey/greenish powder and a smaller patch of red chili powder.</li>
+                    <li><strong>Map UI:</strong> A screenshot of a software interface for selecting a timezone. The location is set to "Dubai" (Asia/Dubai), and a red pin indicates the location on the world map. Several countries in the Middle East/Central Asia region are highlighted in green.</li>
+                    <li><strong>Plant:</strong> A small, green seedling with two large cotyledon leaves growing in a small paper cup filled with soil. It sits on a windowsill next to a clear glass.</li>
+                    <li><strong>Software Menu:</strong> A photo of a computer screen showing a right-click context menu (in Persian) over a pink background. The menu options include "Open Kaiza", "Start Runtime", "Stop Runtime", "View Log", and "Exit". A Python file icon is visible in the background.</li>
+                </ol>
+                <p>Let me know if you have a specific question about any of these!</p>
+            </div>
+        </div>
+
+        <!-- User Message 11 -->
+        <div class="message user">
+            <div class="role">User</div>
+            <div class="content">
+                <div class="file-marker">[file name]: index.html</div>
+                <pre><code>&lt;!doctype html&gt;
+&lt;html lang="fa" dir="rtl"&gt;
+&lt;head&gt;
+&lt;meta charset="utf-8"&gt;
+&lt;meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1"&gt;
+&lt;title&gt;رشته‌خشکار | مدل سه‌بعدی واقعی&lt;/title&gt;
+&lt;style&gt;
+  :root{--ink:#25231f;--muted:#77736b;--paper:#f4f0e8;--gold:#b8792c}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:Tahoma,Arial,sans-serif}
+
+  .stage{height:400vh;position:relative}
+  .sticky{height:100vh;position:sticky;top:0;overflow:hidden;
+    background:radial-gradient(ellipse at 50% 45%,#fffdf8 0%,#f2ede3 48%,#e6dfd2 100%)}
+  #scene{position:absolute;inset:0}
+  canvas{display:block;width:100%;height:100%}
+
+  .top{position:absolute;top:28px;right:clamp(20px,5vw,72px);left:clamp(20px,5vw,72px);
+    display:flex;justify-content:space-between;align-items:flex-start;pointer-events:none;z-index:2}
+  .eyebrow{font-size:11px;letter-spacing:.16em;color:#8b785f;margin-bottom:10px}
+  h1{font-size:clamp(24px,4vw,48px);font-weight:500;margin:0;line-height:1.4}
+  .sub{color:var(--muted);font-size:13px;margin-top:8px}
+  .counter{font-size:12px;color:#7c715f;border:1px solid #d5cabb;
+    padding:9px 13px;border-radius:30px;background:#ffffff70}
+
+  .bottom{position:absolute;bottom:28px;right:clamp(20px,5vw,72px);left:clamp(20px,5vw,72px);
+    display:flex;justify-content:space-between;align-items:end;gap:20px;pointer-events:none;z-index:2}
+  .stage-name{font-size:clamp(22px,3vw,34px);font-weight:500}
+  .stage-desc{font-size:12px;color:var(--muted);margin-top:7px;max-width:340px;line-height:1.9}
+  .scrollhint{font-size:11px;color:#8c806f;display:flex;align-items:center;gap:9px}
+  .track{height:2px;width:100px;background:#d6cbbb;position:relative}
+  .track i{display:block;height:2px;width:0;background:#a86c2b;transition:width .15s linear}
+
+  .loading{position:absolute;inset:0;display:grid;place-items:center;
+    font-size:14px;color:#8b785f;pointer-events:none;transition:opacity .4s;z-index:3}
+  .loading.hide{opacity:0}
+
+  .intro{min-height:100vh;display:grid;place-items:center;text-align:center;
+    padding:60px 24px;background:#25231f;color:#f6f0e6}
+  .intro h2{font-size:clamp(28px,5vw,54px);font-weight:400;margin:0 0 18px}
+  .intro p{color:#c9c0b2;line-height:2;max-width:600px;font-size:14px}
+  .intro small{color:#b88b52;margin-top:28px;display:block}
+
+  @media(max-width:600px){
+    .top{top:18px}.bottom{bottom:20px}.counter{display:none}
+    .sub{max-width:220px;line-height:1.8}
+  }
+&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;section class="stage" id="scrollStage"&gt;
+  &lt;div class="sticky"&gt;
+    &lt;div id="scene"&gt;&lt;/div&gt;
+    &lt;div class="loading" id="loading"&gt;در حال بارگذاری مدل سه‌بعدی…&lt;/div&gt;
+    &lt;header class="top"&gt;
+      &lt;div&gt;
+        &lt;div class="eyebrow"&gt;FARABEKR · FOOD PROCESS STUDY&lt;/div&gt;
+        &lt;h1&gt;رشته‌خشکار&lt;/h1&gt;
+        &lt;div class="sub"&gt;از بافت خام تا طلایی‌شدن در روغن&lt;/div&gt;
+      &lt;/div&gt;
+      &lt;div class="counter"&gt;&lt;span id="percent"&gt;۰&lt;/span&gt;٪ · پیشرفت فرآیند&lt;/div&gt;
+    &lt;/header&gt;
+    &lt;footer class="bottom"&gt;
+      &lt;div&gt;
+        &lt;div class="stage-name" id="stageName"&gt;خمیر خام&lt;/div&gt;
+        &lt;div class="stage-desc" id="stageDesc"&gt;ورقه‌ی لطیف خمیر با شبکه‌ی برجسته و سوراخ‌های منظم&lt;/div&gt;
+      &lt;/div&gt;
+      &lt;div class="scrollhint"&gt;&lt;span&gt;برای ادامه اسکرول کن&lt;/span&gt;
+        &lt;span class="track"&gt;&lt;i id="progress"&gt;&lt;/i&gt;&lt;/span&gt;&lt;/div&gt;
+    &lt;/footer&gt;
+  &lt;/div&gt;
+&lt;/section&gt;
+
+&lt;section class="intro"&gt;
+  &lt;div&gt;
+    &lt;h2&gt;یک بافت، چهار لحظه&lt;/h2&gt;
+    &lt;p&gt;مدل واقعی محصول از پوشه‌ی 3d بارگذاری می‌شود. با اسکرول، تکسچرهای خام، طلایی و سرخ‌شده به‌صورت پیوسته روی مدل جابه‌جا می‌شوند و نور محیط گرم‌تر می‌شود.&lt;/p&gt;
+    &lt;small&gt;مدل: reshteh_roll.glb · تکسچرها: 3d/textures&lt;/small&gt;
+  &lt;/div&gt;
+&lt;/section&gt;
+
+&lt;script type="importmap"&gt;
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+  }
+}
+&lt;/script&gt;
+
+&lt;script type="module"&gt;
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+
+const host      = document.querySelector('#scene');
+const loadingEl = document.querySelector('#loading');
+
+// ---------- صحنه ----------
+const scene  = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(35, innerWidth/innerHeight, .1, 100);
+camera.position.set(0, 2.2, 6.4);
+
+const renderer = new THREE.WebGLRenderer({ antialias:true, alpha:true, powerPreference:'high-performance' });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2)); // محدود برای موبایل
+renderer.setSize(innerWidth, innerHeight);
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+renderer.toneMappingExposure = 1.1;
+host.appendChild(renderer.domElement);
+
+// ---------- نور ----------
+scene.add(new THREE.HemisphereLight(0xfff4df, 0x8c7252, 1.6));
+const key = new THREE.DirectionalLight(0xffffff, 2.6);
+key.position.set(-3, 6, 5); scene.add(key);
+const rim = new THREE.DirectionalLight(0xffc878, 1.6);
+rim.position.set(4, 2, -4); scene.add(rim);
+scene.add(new THREE.AmbientLight(0xffffff, 0.25));
+
+// ---------- مسیرهای نسبی ----------
+const BASE = '3d/';
+const TEX = {
+  raw:    BASE + 'textures/albedo_raw.png',
+  golden: BASE + 'textures/albedo_golden.png',
+  fried:  BASE + 'textures/albedo_fried.png',
+  normal: BASE + 'textures/normal_full.png',
+  roughR: BASE + 'textures/roughness_raw.png',
+  roughG: BASE + 'textures/roughness_golden.png',
+  roughF: BASE + 'textures/roughness_fried.png',
+  ao:     BASE + 'textures/ambient_occlusion.png',
+  opacity:BASE + 'textures/opacity.png'
+};
+
+const loader = new THREE.TextureLoader();
+function loadTex(url, srgb=false){
+  const t = loader.load(url, undefined, undefined, () => {
+    console.warn('تکسچر پیدا نشد:', url);
+  });
+  if (srgb) t.colorSpace = THREE.SRGBColorSpace;
+  t.wrapS = t.wrapT = THREE.RepeatWrapping;
+  t.anisotropy = 4;
+  return t;
+}
+
+// albedoها رنگی هستند
+const texRaw    = loadTex(TEX.raw,    true);
+const texGolden = loadTex(TEX.golden, true);
+const texFried  = loadTex(TEX.fried,  true);
+// بقیه داده هستند
+const texNormal = loadTex(TEX.normal, false);
+const texRoughR = loadTex(TEX.roughR, false);
+const texRoughG = loadTex(TEX.roughG, false);
+const texRoughF = loadTex(TEX.roughF, false);
+const texAO     = loadTex(TEX.ao,     false);
+const texOpacity= loadTex(TEX.opacity,false);
+
+// ---------- متریال PBR مشترک ----------
+const mat = new THREE.MeshStandardMaterial({
+  map: texRaw,
+  normalMap: texNormal,
+  normalScale: new THREE.Vector2(1, 1),
+  roughnessMap: texRoughR,
+  aoMap: texAO,
+  aoMapIntensity: 1.0,
+  transparent: true,
+  alphaMap: texOpacity,
+  opacity: 1,
+  metalness: 0.0,
+  roughness: 1.0,
+  side: THREE.DoubleSide
+});
+
+let model = null;
+
+// ---------- بارگذاری GLB ----------
+const gltfLoader = new GLTFLoader();
+gltfLoader.load(
+  BASE + 'reshteh_roll.glb',
+  (gltf) => {
+    model = gltf.scene;
+
+    model.traverse((child) => {
+      if (child.isMesh) {
+        child.material = mat;
+        child.frustumCulled = true;
+        // برای aoMap نیاز به uv2 است
+        if (child.geometry && !child.geometry.attributes.uv2 && child.geometry.attributes.uv) {
+          child.geometry.setAttribute('uv2', child.geometry.attributes.uv);
+        }
+      }
+    });
+
+    // وسط‌چین و مقیاس‌دهی خودکار
+    const box = new THREE.Box3().setFromObject(model);
+    const size = box.getSize(new THREE.Vector3());
+    const center = box.getCenter(new THREE.Vector3());
+    model.position.sub(center);
+
+    const maxDim = Math.max(size.x, size.y, size.z);
+    const s = 3.0 / maxDim;
+    model.scale.setScalar(s);
+
+    scene.add(model);
+    loadingEl.classList.add('hide');
+  },
+  (xhr) => {
+    if (xhr.total) {
+      const p = Math.round(xhr.loaded / xhr.total * 100);
+      loadingEl.textContent = `بارگذاری مدل… ${p}٪`;
+    }
+  },
+  (err) => {
+    console.error('خطا در بارگذاری GLB:', err);
+    loadingEl.textContent = 'خطا در بارگذاری مدل — کنسول مرورگر را ببینید';
+  }
+);
+
+// سایه‌ی نرم زیر مدل
+const shadow = new THREE.Mesh(
+  new THREE.CircleGeometry(2.6, 48),
+  new THREE.MeshBasicMaterial({ color:0x796b58, transparent:true, opacity:.10 })
+);
+shadow.rotation.x = -Math.PI/2;
+shadow.position.y = -1.6;
+scene.add(shadow);
+
+// ---------- کنترل اسکرول ----------
+const names = ['خمیر خام','در حال سرخ‌شدن','طلایی و آماده'];
+const descs = [
+ 'شبکه‌ی رشته‌ای با سوراخ‌های واقعی و لبه‌های نامنظم',
+ 'رنگ از کرم به طلایی می‌رود و بافت سطح گرم‌تر می‌شود',
+ 'پوسته‌ی طلایی و ترد با حفظ ساختار شبکه'
+];
+
+function smooth(a,b,t){ t=Math.max(0,Math.min(1,(t-a)/(b-a))); return t*t*(3-2*t); }
+
+function update(p){
+  // جابه‌جایی تکسچر albedo و roughness در سه مرحله
+  if (p &lt; 0.5) {
+    mat.map = texRaw;
+    mat.roughnessMap = texRoughR;
+  } else if (p &lt; 0.8) {
+    mat.map = texGolden;
+    mat.roughnessMap = texRoughG;
+  } else {
+    mat.map = texFried;
+    mat.roughnessMap = texRoughF;
+  }
+  mat.needsUpdate = true;
+
+  // گرم‌تر شدن نور محیط با پیشرفت
+  const heat = smooth(0.2, 1.0, p);
+  renderer.toneMappingExposure = 1.05 + heat * 0.18;
+  key.color.setHSL(0.11, 0.15 + heat * 0.35, 0.98);
+  rim.intensity = 1.4 + heat * 1.2;
+
+  // چرخش و شناوری ملایم
+  if (model) {
+    model.rotation.y = p * Math.PI * 1.1;
+    model.rotation.x = -0.08 + smooth(0.1, 0.5, p) * 0.12;
+    model.position.y = Math.sin(p * Math.PI) * 0.15;
+  }
+
+  // متن مرحله
+  const stage = p &lt; 0.4 ? 0 : p &lt; 0.75 ? 1 : 2;
+  document.querySelector('#stageName').textContent = names[stage];
+  document.querySelector('#stageDesc').textContent = descs[stage];
+  document.querySelector('#percent').textContent =
+    Math.round(p*100).toLocaleString('fa-IR');
+  document.querySelector('#progress').style.width = (p*100) + '%';
+}
+
+function onScroll(){
+  const el = document.querySelector('#scrollStage');
+  const max = el.offsetHeight - innerHeight;
+  const p = Math.max(0, Math.min(1, -el.getBoundingClientRect().top / max));
+  update(p);
+}
+
+// ---------- حلقه‌ی رندر ----------
+let start = performance.now();
+function animate(now){
+  requestAnimationFrame(animate);
+  const t = (now - start) * .001;
+  if (model) {
+    model.position.y += Math.sin(t * 1.2) * 0.0016;
+    model.rotation.y += 0.0009;
+  }
+  camera.position.x = Math.sin(t * .2) * 0.08;
+  camera.lookAt(0, 0, 0);
+  renderer.render(scene, camera);
+}
+requestAnimationFrame(animate);
+
+addEventListener('scroll', onScroll, { passive:true });
+addEventListener('resize', () => {
+  camera.aspect = innerWidth/innerHeight;
+  camera.updateProjectionMatrix();
+  renderer.setSize(innerWidth, innerHeight);
+});
+update(0); onScroll();
+&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+            </div>
+        </div>
+
+        <!-- Assistant Message 11 -->
+        <div class="message assistant">
+            <div class="role">Assistant</div>
+            <div class="content">
+                <p>This is a really well-structured and visually engaging HTML file! It creates a scroll-driven 3D product showcase for <strong>"رشته‌خشکار" (Reshteh Khoshkar)</strong>, a traditional Iranian sweet. </p>
+                <p>You are using Three.js to transition a 3D model through different states of cooking (raw dough → golden → fried) as the user scrolls down the page.</p>
+                <p>Here is a breakdown of how your code works and a few technical notes on it:</p>
+                
+                <h3>What the Code Does</h3>
+                <ol>
+                    <li><strong>The Layout:</strong> It uses a <code>sticky</code> container inside a tall scrolling section (<code>height: 400vh</code>). This keeps the 3D canvas fixed on the screen while the user scrolls, creating a "scrollytelling" effect.</li>
+                    <li><strong>3D Setup:</strong> It uses Three.js with an <code>ACESFilmicToneMapping</code> for realistic lighting. It sets up a <code>PerspectiveCamera</code> and adds a hemisphere light, a directional key light, and a warm rim light.</li>
+                    <li><strong>Asset Loading:</strong> It loads a <code>.glb</code> model and textures from a <code>3d/</code> directory. It correctly assigns the <code>albedo</code> (color) maps as <code>SRGBColorSpace</code>, while keeping the normal, roughness, and AO maps as linear data.</li>
+                    <li><strong>Material Morphing:</strong> It uses a single <code>MeshStandardMaterial</code>. As the user scrolls, the <code>update(p)</code> function swaps out the <code>map</code> and <code>roughnessMap</code> depending on the scroll percentage (<code>p</code>).</li>
+                    <li><strong>Dynamic Lighting & Motion:</strong> As the scroll progresses, the lighting gets warmer (simulating frying), and the model rotates slowly.</li>
+                    <li><strong>UI Updates:</strong> It updates the text (stage name, description, and percentage) and a progress bar at the bottom based on the scroll position.</li>
+                </ol>
+
+                <h3>A Few Technical Notes & Suggestions</h3>
+                <ul>
+                    <li><strong>Texture Path Issue:</strong> In your previous messages, you uploaded two images of a jar with chunky halva inside. <strong>Note:</strong> If you are using those exact images for the textures, they are photographs of food, not seamless texture maps. For this 3D model to look right, the files (<code>albedo_raw.png</code>, <code>normal_full.png</code>, etc.) must be properly authored texture maps mapped to the UVs of the <code>reshteh_roll.glb</code>.</li>
+                    <li><strong>Opacity Map:</strong> You have <code>transparent: true</code> and an <code>alphaMap</code>. Make sure your GLB model's geometry is actually a flat plane or a mesh with proper UVs, otherwise, the alpha map might clip out parts of the model you didn't intend.</li>
+                    <li><strong>Scroll Math:</strong> Your <code>onScroll</code> function calculates <code>p</code> based on <code>-el.getBoundingClientRect().top / max</code>. This is correct. However, ensure that <code>document.querySelector('#scrollStage')</code> is actually 400vh tall; otherwise, the calculation will be off.</li>
+                    <li><strong>Animation Loop:</strong> In your <code>animate</code> function, you are adding to <code>model.position.y</code> and <code>model.rotation.y</code> every frame (<code>model.position.y += Math.sin(...)</code>). This will cause the model to drift infinitely over time. It is usually better to calculate the base position/rotation in the <code>update(p)</code> function and apply the floating effect relative to that base state.</li>
+                    <li><strong>Performance:</strong> You limited <code>setPixelRatio</code> to 2. This is excellent for mobile performance.</li>
+                </ul>
+                <p>If you are running into any specific bugs (e.g., the model isn't showing up, the textures look stretched, or the scroll isn't working), let me know!</p>
+            </div>
+        </div>
+
+    </div>
+</body>
+</html>
+```
